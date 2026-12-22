@@ -1,4 +1,4 @@
-# Posterify AI Movie Poster
+Posterify AI Movie Poster
 
 Generate poster film AI dari deskripsi teks, bisa pilih style, ratio, jumlah gambar, dan nama film.
 
@@ -6,65 +6,67 @@ Creator: Rin imup
 Base: https://posterifyai.com
 Sumber: https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m
 
-## Daftar Action
+Daftar Action
 
 | Action | Input | Hasil |
 |---|---|---|
 | styles | - | total, styles, ratios, numbers |
 | generate | deskripsi poster | prompt, style, ratio, number, name, taskId, total, images |
 
-## Install
+Install
 
-    npm i axios cheerio
+npm i axios cheerio
 
-## Cara Pakai di Terminal
+Cara Pakai di Terminal
 
-    node scrape.js styles
-    node scrape.js generate a brave astronaut cat on mars --style "Science Fiction" --ratio 2:3 --number 1 --name "Mars Cat"
-    node scrape.js test
-    node scrape.js --help
+node scrape.js styles
+node scrape.js generate a brave astronaut cat on mars --style "Science Fiction" --ratio 2:3 --number 1 --name "Mars Cat"
+node scrape.js test
+node scrape.js --help
 
-## Cara Pakai di Kode
+Cara Pakai di Kode
 
-    const { actions } = require('./scrape');
+const { actions } = require('./scrape');
 
-    (async () => {
-      const result = await actions.generate.run(
-        'a brave astronaut cat on mars, cinematic',
-        { style: 'Science Fiction', ratio: '2:3', number: 1, name: 'Mars Cat' }
-      );
+(async () => {
+  const result = await actions.generate.run(
+    'a brave astronaut cat on mars, cinematic',
+    { style: 'Science Fiction', ratio: '2:3', number: 1, name: 'Mars Cat' }
+  );
 
-      if (!result.ok) return console.log(result.data.message);
+  if (!result.ok) return console.log(result.data.message);
 
-      console.log(result.data.images);
-    })();
+  console.log(result.data.images);
+})();
 
-## Contoh Output
+Contoh Output
 
 Sukses:
 
-    {
-      "ok": true,
-      "status": 200,
-      "creator": "Rin imup",
-      "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
-      "data": {
-        "prompt": "a brave astronaut cat on mars, cinematic",
-        "style": "default",
-        "ratio": "2:3",
-        "number": 1,
-        "name": "",
-        "total": 1,
-        "images": ["https://posterifyai-oss-us.oss-us-west-1.aliyuncs.com/generate/default/389f47df-2115-47c4-b578-58f6636169d5-0-0.png"]
-      }
-    }
+{
+  "ok": true,
+  "status": 200,
+  "creator": "Rin imup",
+  "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
+  "data": {
+    "prompt": "a brave astronaut cat on mars, cinematic",
+    "style": "default",
+    "ratio": "2:3",
+    "number": 1,
+    "name": "",
+    "total": 1,
+    "images": [
+      "https://posterifyai-oss-us.oss-us-west-1.aliyuncs.com/generate/default/389f47df-2115-47c4-b578-58f6636169d5-0-0.png"
+    ]
+  }
+}
 
 Gagal:
 
-    {
-      "ok": false,
-      "status": 500,
-      "creator": "Rin imup",
-      "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
-      "data": { "message": "Style tidak dikenal" }
-    }
+{
+  "ok": false,
+  "status": 500,
+  "creator": "Rin imup",
+  "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
+  "data": { "message": "Style tidak dikenal" }
+}
