@@ -1,30 +1,46 @@
-Posterify AI Movie Poster
+🎬 Posterify AI Movie Poster
 
-Generate poster film AI dari deskripsi teks, bisa pilih style, ratio, jumlah gambar, dan nama film.
+> ✨ Generate poster film AI dari deskripsi teks — bisa pilih **style**, **ratio**, **jumlah gambar**, dan **nama film**. Gratis, tanpa login!
 
-Creator: Rin imup
-Base: https://posterifyai.com
-Sumber: https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m
+| Info | Detail |
+|---|---|
+| 👩‍💻 Creator | Rin imup |
+| 🌐 Base | https://posterifyai.com |
+| 📢 Sumber | https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m |
 
-Daftar Action
+---
+
+📋 Daftar Action
 
 | Action | Input | Hasil |
 |---|---|---|
-| styles | - | total, styles, ratios, numbers |
-| generate | deskripsi poster | prompt, style, ratio, number, name, taskId, total, images |
+| `styles` | - | total, styles, ratios, numbers |
+| `generate` | deskripsi poster | prompt, style, ratio, number, name, taskId, total, images |
 
-Install
+🎨 Pilihan Style
+`default` • `Mystery` • `Action` • `Romance` • `Science Fiction` • `Horror` • `Adventure` • `Comedy` • `Drama` • `Crime` • `History` • `Fantasy` • `Animation` • `Biography` • `Family` • `War` • `Western` • `Documentary` • `Disaster` • `Ghibli`
+
+📐 Pilihan Ratio
+`2:3` • `1:1` • `3:2` • `9:16`
+
+---
+
+📦 Install
 
 npm i axios cheerio
 
-Cara Pakai di Terminal
+---
+
+💻 Cara Pakai di Terminal
 
 node scrape.js styles
 node scrape.js generate a brave astronaut cat on mars --style "Science Fiction" --ratio 2:3 --number 1 --name "Mars Cat"
 node scrape.js test
 node scrape.js --help
 
-Cara Pakai di Kode
+---
+
+🧩 Cara Pakai di Kode
 
 const { actions } = require('./scrape');
 
@@ -39,9 +55,9 @@ const { actions } = require('./scrape');
   console.log(result.data.images);
 })();
 
-Contoh Output
+---
 
-Sukses:
+✅ Contoh Output Sukses
 
 {
   "ok": true,
@@ -61,7 +77,7 @@ Sukses:
   }
 }
 
-Gagal:
+❌ Contoh Output Gagal
 
 {
   "ok": false,
@@ -70,3 +86,7 @@ Gagal:
   "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
   "data": { "message": "Style tidak dikenal" }
 }
+
+---
+
+> 🎀 Dibuat oleh **Rin imup** — plis jangan hapus WM ya
