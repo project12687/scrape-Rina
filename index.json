@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "Pomnnnue",
+      "name": "ADMUSIFY",
+      "file": "admusify.js",
+      "category": "Music",
+      "type": "javascript",
+      "description": "yaaa gitu musik",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : ADMUSIFY Music Search, Stream & Lyrics\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://admusify(.)freebuff(.)site",
+      "size": 9915,
+      "lines": 360,
+      "createdAt": "2026-12-22T03:56:10.291Z",
+      "updatedAt": "2026-12-22T03:56:10.291Z"
+    }
+  ]
+}
