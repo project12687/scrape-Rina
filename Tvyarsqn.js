@@ -2,7 +2,7 @@
 ᘎ 𝗡𝗮𝗺𝗲 : Sokuja Anime Catalog
 ᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup
 ᘎ 𝗕𝗮𝘀𝗲 : https://x6(.)sokuja(.)uk
-ᘎ 𝗦𝘂𝗺𝗯𝗲𝗿 : https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m
+ᘎ 𝗦𝘂𝗺𝗯𝗲𝗿 : https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H
 ✎ 𝗡𝗼𝘁𝗲 : Eror? fix sendiri ya
 **/
 
@@ -10,7 +10,7 @@ const axios = require('axios');
 const cheerio = require('cheerio');
 
 const creator = 'Rin imup';
-const source = 'https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m';
+const source = 'https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H';
 const BASE = 'https://x6.sokuja.uk';
 const HEAD = {
   'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36',
