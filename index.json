@@ -56,6 +56,20 @@
       "lines": 440,
       "createdAt": "2026-12-22T10:34:37.269Z",
       "updatedAt": "2026-12-22T10:34:37.269Z"
+    },
+    {
+      "id": "Vbmbpdeh",
+      "name": "Drama melolo",
+      "file": "Vbmbpdeh.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "lumayan lengkap lah coba ajaaa",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Melolo\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://melolo(.)com",
+      "size": 12007,
+      "lines": 387,
+      "createdAt": "2026-12-22T12:38:41.629Z",
+      "updatedAt": "2026-12-22T12:38:41.629Z"
     }
   ]
 }
