@@ -1,4 +1,4 @@
-Ꮺ Sokuja Anime Catalog
+ᥫ᭡ Sokuja Anime Catalog
 
 > ✎ Home, ongoing, completed, movie, search, detail, episodes.
 
@@ -10,7 +10,7 @@
 
 ---
 
-ᘎ Daftar Action
+ꕥ Daftar Action
 
 | Action | Input | Hasil |
 |---|---|---|
@@ -24,13 +24,13 @@
 
 ---
 
-ᘎ Install
+ꕥ Install
 
 npm i axios cheerio
 
 ---
 
-ᘎ Cara Pakai di Terminal
+ꕥ Cara Pakai di Terminal
 
 node scrape.js home
 node scrape.js ongoing
@@ -43,7 +43,7 @@ node scrape.js test
 
 ---
 
-ᘎ Cara Pakai di Kode
+ꕥ Cara Pakai di Kode
 
 const { actions } = require('./scrape');
 
