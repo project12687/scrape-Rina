@@ -1,4 +1,4 @@
-🎬 Melolo Drama Search & Download
+🎬 Melolo Drama
 
 > ✨ Home, trending, kategori, search, detail, episode, novel, ranking, related, download.
 
