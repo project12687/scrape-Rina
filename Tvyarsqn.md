@@ -6,7 +6,7 @@
 |---|---|
 | 👩‍💻 Creator | Rin imup |
 | 🌐 Base | https://x6.sokuja.uk |
-| 📢 Sumber | https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m |
+| 📢 Sumber | https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H |
 
 ---
 
@@ -60,7 +60,7 @@ const { actions } = require('./scrape');
   "ok": true,
   "status": 200,
   "creator": "Rin imup",
-  "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
+  "source": "https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H",
   "data": { "total": 48, "items": [] }
 }
 
@@ -70,6 +70,6 @@ const { actions } = require('./scrape');
   "ok": false,
   "status": 500,
   "creator": "Rin imup",
-  "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
+  "source": "https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H",
   "data": { "message": "Daftar kosong" }
 }
