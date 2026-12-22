@@ -14,6 +14,20 @@
       "lines": 281,
       "createdAt": "2026-12-22T09:02:54.339Z",
       "updatedAt": "2026-12-22T09:02:54.339Z"
+    },
+    {
+      "id": "Yfphmvsr",
+      "name": "ADMUSIFY",
+      "file": "Yfphmvsr.js",
+      "category": "Music",
+      "type": "javascript",
+      "hasReadme": false,
+      "description": "musik lengkap",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : ADMUSIFY Music Search, Stream & Lyrics\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://admusify(.)freebuff(.)site",
+      "size": 9915,
+      "lines": 360,
+      "createdAt": "2026-12-22T09:20:52.423Z",
+      "updatedAt": "2026-12-22T09:20:52.423Z"
     }
   ]
 }
