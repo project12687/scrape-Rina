@@ -84,6 +84,20 @@
       "lines": 255,
       "createdAt": "2026-12-22T13:27:34.093Z",
       "updatedAt": "2026-12-22T13:27:34.093Z"
+    },
+    {
+      "id": "Tvyarsqn",
+      "name": "anime sokuja",
+      "file": "Tvyarsqn.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "animekkk",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Sokuja Anime Catalog\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://x6(.)sokuja(.)uk",
+      "size": 8259,
+      "lines": 274,
+      "createdAt": "2026-12-22T13:48:51.299Z",
+      "updatedAt": "2026-12-22T13:48:51.299Z"
     }
   ]
 }
