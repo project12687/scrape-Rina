@@ -28,6 +28,20 @@
       "lines": 360,
       "createdAt": "2026-12-22T09:20:52.423Z",
       "updatedAt": "2026-12-22T09:20:52.423Z"
+    },
+    {
+      "id": "Lpdegclz",
+      "name": "Pinedrama",
+      "file": "Lpdegclz.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "yaaaa gituu dehhh",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : PineDrama Home, Search, Detail & Download\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://play(.)google(.)com/store/apps/details?id=com.ss.a…",
+      "size": 16272,
+      "lines": 541,
+      "createdAt": "2026-12-22T09:59:17.366Z",
+      "updatedAt": "2026-12-22T09:59:17.366Z"
     }
   ]
 }
