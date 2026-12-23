@@ -236,6 +236,41 @@ const actions = {
     }
   },
 
+  stalker: {
+    sampleInput: 'avengedsevenfold',
+    run: async (input) => {
+      const user = await resolveUser(input);
+      const get = async (path, mapper) => {
+        const data = await apiGet('/users/' + user.id + path, {
+          limit: 20,
+          linked_partitioning: 1
+        });
+        return (data.collection || []).map(mapper).filter(Boolean);
+      };
+      const tracksData = await apiGet('/users/' + user.id + '/tracks', { limit: 20 });
+      const [playlists, albums, likes, followers, following, comments] =
+        await Promise.all([
+          get('/playlists', mapPlaylist),
+          get('/albums', mapPlaylist),
+          get('/likes', (item) => (item.track ? mapTrack(item.track) : null)),
+          get('/followers', mapUser),
+          get('/followings', mapUser),
+          get('/comments', mapComment)
+        ]);
+      return ok({
+        ...mapUser(user),
+        description: user.description || '',
+        latestTracks: (tracksData.collection || []).map(mapTrack),
+        playlists,
+        albums,
+        likes,
+        followersList: followers,
+        followingList: following,
+        comments
+      });
+    }
+  },
+
   userplaylists: {
     sampleInput: 'avengedsevenfold',
     run: async (input) =>
@@ -427,6 +462,7 @@ async function main() {
     console.log(' node scrape.js playlists avenged sevenfold');
     console.log(' node scrape.js albums avenged sevenfold');
     console.log(' node scrape.js user avengedsevenfold');
+    console.log(' node scrape.js stalker avengedsevenfold');
     console.log(' node scrape.js userplaylists avengedsevenfold');
     console.log(' node scrape.js useralbums avengedsevenfold');
     console.log(' node scrape.js likes forss');
