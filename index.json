@@ -98,6 +98,20 @@
       "lines": 274,
       "createdAt": "2026-12-22T13:48:51.299Z",
       "updatedAt": "2026-12-22T14:10:55.032Z"
+    },
+    {
+      "id": "Ervsgvef",
+      "name": "SoundCloud",
+      "file": "Ervsgvef.js",
+      "category": "Music",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "lumayan lengkap ya",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : SoundCloud\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://soundcloud(.)com",
+      "size": 15774,
+      "lines": 458,
+      "createdAt": "2026-12-23T01:33:35.447Z",
+      "updatedAt": "2026-12-23T01:33:35.447Z"
     }
   ]
 }
