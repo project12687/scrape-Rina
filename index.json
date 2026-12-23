@@ -210,6 +210,20 @@
       "lines": 416,
       "createdAt": "2026-12-23T11:05:01.085Z",
       "updatedAt": "2026-12-23T11:05:01.085Z"
+    },
+    {
+      "id": "Sbsnbyde",
+      "name": "Konmik",
+      "file": "Sbsnbyde.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "lumayan yaaaa",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : KonMik Catalog\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://api.konkon(.)id",
+      "size": 6883,
+      "lines": 243,
+      "createdAt": "2026-12-23T11:28:09.734Z",
+      "updatedAt": "2026-12-23T11:28:09.734Z"
     }
   ]
 }
