@@ -112,6 +112,20 @@
       "lines": 458,
       "createdAt": "2026-12-23T01:33:35.447Z",
       "updatedAt": "2026-12-23T01:33:35.447Z"
+    },
+    {
+      "id": "Yjllecab",
+      "name": "stalker Roblox",
+      "file": "Yjllecab.js",
+      "category": "Stalker",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "yaaaa ambil data profil Roblox, lumayan lengkap",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Roblox Stalker\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://roblox(.)com",
+      "size": 7819,
+      "lines": 237,
+      "createdAt": "2026-12-23T02:39:47.481Z",
+      "updatedAt": "2026-12-23T02:39:47.481Z"
     }
   ]
 }
