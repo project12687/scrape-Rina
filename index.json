@@ -154,6 +154,20 @@
       "lines": 304,
       "createdAt": "2026-12-23T06:41:26.445Z",
       "updatedAt": "2026-12-23T06:41:26.445Z"
+    },
+    {
+      "id": "Mnpaelna",
+      "name": "Kick",
+      "file": "Mnpaelna.js",
+      "category": "Stalker",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "yaaa bukan stalker doang si lengkap lah",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Kick Stalker\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://kick(.)com",
+      "size": 10612,
+      "lines": 372,
+      "createdAt": "2026-12-23T09:11:10.630Z",
+      "updatedAt": "2026-12-23T09:11:10.630Z"
     }
   ]
 }
