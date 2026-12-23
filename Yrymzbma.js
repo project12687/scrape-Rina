@@ -88,26 +88,73 @@ const detail = (type) => async (input) => {
   return ok(mapEntity(entity, id));
 };
 
+const token = async () => {
+  const r = await request({
+    url: 'https://open.spotify.com/embed/track/11dFghVXANMlKmJXsNCbNl'
+  });
+  const $ = cheerio.load(r.data);
+  const raw = $('#__NEXT_DATA__').html();
+  return JSON.parse(raw).props.pageProps.state.settings.session.accessToken;
+};
+
+const spotifySearch = async (keyword) => {
+  const r = await request({
+    method: 'post',
+    url: 'https://api-partner.spotify.com/pathfinder/v2/query',
+    headers: {
+      ...HEAD,
+      authorization: 'Bearer ' + await token(),
+      'app-platform': 'WebPlayer'
+    },
+    data: {
+      variables: {
+        searchTerm: keyword,
+        offset: 0,
+        limit: 10,
+        numberOfTopResults: 5,
+        includeAudiobooks: false,
+        includeArtistHasConcertsField: false,
+        includePreReleases: false
+      },
+      operationName: 'searchDesktop',
+      extensions: {
+        persistedQuery: {
+          version: 1,
+          sha256Hash: 'eef7cc54888d91bdd6802623477873caa3948ae173a0c34fd86827b267e94c03'
+        }
+      }
+    }
+  });
+  if (r.status !== 200 || !r.data.data) throw new Error('search: HTTP ' + r.status);
+  return r.data.data.searchV2;
+};
+
+const mapSearch = (section) => ((section && section.items) || [])
+  .map((item) => (item.item && item.item.data) || item.data || item)
+  .filter(Boolean)
+  .map((item) => ({
+    title: item.name || (item.profile && item.profile.name) || '',
+    uri: item.uri || '',
+    url: item.uri
+      ? 'https://open.spotify.com/' + item.uri.split(':')[1] + '/' + item.uri.split(':')[2]
+      : ''
+  }))
+  .filter((item) => item.title);
+
 const actions = {
   search: {
     sampleInput: 'avenged sevenfold',
     run: async (input) => {
       const keyword = String(input || '').trim();
       if (!keyword) return err('Isi kata kunci');
-      const r = await request({
-        url: 'https://itunes.apple.com/search',
-        params: { term: keyword, media: 'music', limit: 20 }
+      const data = await spotifySearch(keyword);
+      return ok({
+        keyword,
+        tracks: mapSearch(data.tracksV2),
+        artists: mapSearch(data.artists),
+        albums: mapSearch(data.albumsV2),
+        playlists: mapSearch(data.playlists)
       });
-      const items = ((r.data && r.data.results) || []).map((item) => ({
-        title: item.trackName || item.collectionName,
-        artist: item.artistName,
-        album: item.collectionName || '',
-        previewUrl: item.previewUrl || '',
-        cover: item.artworkUrl100 || '',
-        url: item.trackViewUrl || item.collectionViewUrl || ''
-      }));
-      if (!items.length) return err('Search kosong');
-      return ok({ keyword, total: items.length, items });
     }
   },
 
@@ -171,19 +218,10 @@ const actions = {
   },
 
   newreleases: {
-    sampleInput: 'new',
+    sampleInput: 'new music',
     run: async () => {
-      const r = await request({
-        url: 'https://itunes.apple.com/search',
-        params: { term: 'new music', media: 'music', entity: 'album', limit: 20 }
-      });
-      const items = ((r.data && r.data.results) || []).map((item) => ({
-        title: item.collectionName,
-        artist: item.artistName,
-        releaseDate: item.releaseDate || '',
-        cover: item.artworkUrl100 || '',
-        url: item.collectionViewUrl || ''
-      }));
+      const data = await spotifySearch('new music');
+      const items = mapSearch(data.albumsV2);
       if (!items.length) return err('New releases kosong');
       return ok({ total: items.length, items });
     }
