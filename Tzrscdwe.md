@@ -1,6 +1,6 @@
-🎉 SoundCloud
+🎧 SoundCloud
 
-> ✨ Search lagu, user, playlist, profil, track, stream.
+> ✨ 21 action: home, search, user, playlist, track, stream, download.
 
 | Info | Detail |
 |---|---|
@@ -10,38 +10,51 @@
 
 ---
 
-💫 Daftar Action
+📋 Daftar Action
 
 | Action | Input | Hasil |
 |---|---|---|
-| `search` | kata kunci | total, items |
-| `users` | kata kunci | total, items |
-| `playlists` | kata kunci | total, items |
+| `home` | - | sections |
+| `search` | kata kunci | items lagu |
+| `users` | kata kunci | items user |
+| `playlists` | kata kunci | items playlist |
+| `albums` | kata kunci | items album |
 | `user` | username | profil, latestTracks |
-| `track` | URL track | detail lagu |
-| `stream` | URL track | streamUrl |
+| `userplaylists` | username | items |
+| `useralbums` | username | items |
+| `likes` | username | items |
+| `followers` | username | items |
+| `following` | username | items |
+| `usercomments` | username | items |
+| `playlist` | URL playlist | items lagu |
+| `track` | URL track | detail |
+| `comments` | URL track | items |
+| `related` | URL track | items |
+| `likers` | URL track | items |
+| `reposters` | URL track | items |
+| `station` | URL track | items |
+| `stream` | URL track | streamUrl m3u8 |
+| `download` | URL track | downloadUrl m3u8 |
 
 ---
 
-💫 Install
+📦 Install
 
 npm i axios cheerio
 
 ---
 
-💫 Cara Pakai di Terminal
+💻 Cara Pakai di Terminal
 
+node scrape.js home
 node scrape.js search avenged sevenfold
-node scrape.js users avenged sevenfold
-node scrape.js playlists avenged sevenfold
 node scrape.js user avengedsevenfold
-node scrape.js track https://soundcloud.com/avengedsevenfold/nightmare
-node scrape.js stream https://soundcloud.com/avengedsevenfold/nightmare
+node scrape.js download https://soundcloud.com/forss/flickermood
 node scrape.js test
 
 ---
 
-💫 Cara Pakai di Kode
+🧩 Cara Pakai di Kode
 
 const { actions } = require('./scrape');
 
@@ -69,5 +82,5 @@ const { actions } = require('./scrape');
   "status": 500,
   "creator": "Rin imup",
   "source": "https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H",
-  "data": { "message": "Hasil pencarian kosong" }
+  "data": { "message": "Stream polos tidak tersedia, track ini cuma encrypted HLS" }
 }
