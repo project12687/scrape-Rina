@@ -196,6 +196,20 @@
       "lines": 260,
       "createdAt": "2026-12-23T10:52:21.787Z",
       "updatedAt": "2026-12-23T10:52:21.787Z"
+    },
+    {
+      "id": "Ytkndlbz",
+      "name": "Cinevibes",
+      "file": "Ytkndlbz.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "tau kan?",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : CineVibes Catalog\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://cinevibes(.)lk",
+      "size": 12001,
+      "lines": 416,
+      "createdAt": "2026-12-23T11:05:01.085Z",
+      "updatedAt": "2026-12-23T11:05:01.085Z"
     }
   ]
 }
