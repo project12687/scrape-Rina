@@ -120,42 +120,6 @@ const resolveUser = async (input) => {
   return resolveUrl(BASE + '/' + name);
 };
 
-const userCollection = async (input, path, mapper, emptyMessage) => {
-  const user = await resolveUser(input);
-  const data = await apiGet('/users/' + user.id + path, {
-    limit: 20,
-    linked_partitioning: 1
-  });
-  const items = (data.collection || []).map(mapper).filter(Boolean);
-  if (!items.length) return err(emptyMessage);
-  return ok({ username: user.username, total: items.length, items });
-};
-
-const trackCollection = async (input, path, mapper, params, emptyMessage) => {
-  const track = await resolveUrl(input);
-  const data = await apiGet('/tracks/' + track.id + path, {
-    limit: 20,
-    ...params
-  });
-  const items = (data.collection || []).map(mapper).filter(Boolean);
-  if (!items.length) return err(emptyMessage);
-  return ok({ title: track.title, total: items.length, items });
-};
-
-const searchCollection = async (input, path, mapper, emptyMessage) => {
-  const keyword = String(input || '').trim();
-  if (!keyword) return err('Isi kata kunci');
-  const data = await apiGet(path, { q: keyword, limit: 20 });
-  const items = (data.collection || []).map(mapper);
-  if (!items.length) return err(emptyMessage);
-  return ok({
-    keyword,
-    total: items.length,
-    totalResults: data.total_results || items.length,
-    items
-  });
-};
-
 const streamData = async (input) => {
   const track = await resolveUrl(input);
   const transcodings = (track.media && track.media.transcodings) || [];
@@ -201,37 +165,21 @@ const actions = {
 
   search: {
     sampleInput: 'avenged sevenfold',
-    run: async (input) =>
-      searchCollection(input, '/search/tracks', mapTrack, 'Hasil pencarian kosong')
-  },
-
-  users: {
-    sampleInput: 'avenged sevenfold',
-    run: async (input) =>
-      searchCollection(input, '/search/users', mapUser, 'User tidak ditemukan')
-  },
-
-  playlists: {
-    sampleInput: 'avenged sevenfold',
-    run: async (input) =>
-      searchCollection(input, '/search/playlists', mapPlaylist, 'Playlist tidak ditemukan')
-  },
-
-  albums: {
-    sampleInput: 'avenged sevenfold',
-    run: async (input) =>
-      searchCollection(input, '/search/albums', mapPlaylist, 'Album tidak ditemukan')
-  },
-
-  user: {
-    sampleInput: 'avengedsevenfold',
     run: async (input) => {
-      const user = await resolveUser(input);
-      const tracks = await apiGet('/users/' + user.id + '/tracks', { limit: 20 });
+      const keyword = String(input || '').trim();
+      if (!keyword) return err('Isi kata kunci');
+      const [tracks, users, playlists, albums] = await Promise.all([
+        apiGet('/search/tracks', { q: keyword, limit: 20 }),
+        apiGet('/search/users', { q: keyword, limit: 20 }),
+        apiGet('/search/playlists', { q: keyword, limit: 20 }),
+        apiGet('/search/albums', { q: keyword, limit: 20 })
+      ]);
       return ok({
-        ...mapUser(user),
-        description: user.description || '',
-        latestTracks: (tracks.collection || []).map(mapTrack)
+        keyword,
+        tracks: (tracks.collection || []).map(mapTrack),
+        users: (users.collection || []).map(mapUser),
+        playlists: (playlists.collection || []).map(mapPlaylist),
+        albums: (albums.collection || []).map(mapPlaylist)
       });
     }
   },
@@ -271,47 +219,6 @@ const actions = {
     }
   },
 
-  userplaylists: {
-    sampleInput: 'avengedsevenfold',
-    run: async (input) =>
-      userCollection(input, '/playlists', mapPlaylist, 'Playlist user kosong')
-  },
-
-  useralbums: {
-    sampleInput: 'avengedsevenfold',
-    run: async (input) =>
-      userCollection(input, '/albums', mapPlaylist, 'Album user kosong')
-  },
-
-  likes: {
-    sampleInput: 'forss',
-    run: async (input) =>
-      userCollection(
-        input,
-        '/likes',
-        (item) => (item.track ? mapTrack(item.track) : null),
-        'Likes user kosong'
-      )
-  },
-
-  followers: {
-    sampleInput: 'avengedsevenfold',
-    run: async (input) =>
-      userCollection(input, '/followers', mapUser, 'Followers kosong')
-  },
-
-  following: {
-    sampleInput: 'avengedsevenfold',
-    run: async (input) =>
-      userCollection(input, '/followings', mapUser, 'Following kosong')
-  },
-
-  usercomments: {
-    sampleInput: 'forss',
-    run: async (input) =>
-      userCollection(input, '/comments', mapComment, 'Komentar user kosong')
-  },
-
   playlist: {
     sampleInput: 'https://soundcloud.com/avengedsevenfold/sets/statica',
     run: async (input) => {
@@ -343,91 +250,46 @@ const actions = {
     }
   },
 
+  album: {
+    sampleInput: 'https://soundcloud.com/avengedsevenfold/sets/statica',
+    run: async (input) => actions.playlist.run(input)
+  },
+
   track: {
     sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
     run: async (input) => {
       const track = await resolveUrl(input);
+      const get = async (path, mapper, params) => {
+        const data = await apiGet('/tracks/' + track.id + path, {
+          limit: 20,
+          ...params
+        });
+        return (data.collection || []).map(mapper).filter(Boolean);
+      };
+      const [comments, related, likers, reposters, station] =
+        await Promise.all([
+          get('/comments', mapComment, { threaded: 1, linked_partitioning: 1 }),
+          get('/related', mapTrack, {}),
+          get('/likers', mapUser, { linked_partitioning: 1 }),
+          get('/reposters', mapUser, { linked_partitioning: 1 }),
+          apiGet(
+            '/stations/soundcloud:track-stations:' + track.id + '/tracks',
+            { limit: 20 }
+          ).then((data) =>
+            (data.collection || []).filter((item) => item.title).map(mapTrack)
+          )
+        ]);
       return ok({
         ...mapTrack(track),
         description: track.description || '',
-        comments: track.comment_count || 0,
+        commentCount: track.comment_count || 0,
         reposts: track.reposts_count || 0,
-        downloadable: Boolean(track.downloadable)
-      });
-    }
-  },
-
-  comments: {
-    sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
-    run: async (input) =>
-      trackCollection(
-        input,
-        '/comments',
-        mapComment,
-        { threaded: 1, linked_partitioning: 1 },
-        'Komentar kosong'
-      )
-  },
-
-  related: {
-    sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
-    run: async (input) =>
-      trackCollection(input, '/related', mapTrack, {}, 'Related kosong')
-  },
-
-  likers: {
-    sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
-    run: async (input) =>
-      trackCollection(
-        input,
-        '/likers',
-        mapUser,
-        { linked_partitioning: 1 },
-        'Likers kosong'
-      )
-  },
-
-  reposters: {
-    sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
-    run: async (input) =>
-      trackCollection(
-        input,
-        '/reposters',
-        mapUser,
-        { linked_partitioning: 1 },
-        'Reposters kosong'
-      )
-  },
-
-  station: {
-    sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
-    run: async (input) => {
-      const track = await resolveUrl(input);
-      const data = await apiGet(
-        '/stations/soundcloud:track-stations:' + track.id + '/tracks',
-        { limit: 20 }
-      );
-      const items = (data.collection || [])
-        .filter((item) => item.title)
-        .map(mapTrack)
-        .slice(0, 20);
-      if (!items.length) return err('Station kosong');
-      return ok({ title: track.title, total: items.length, items });
-    }
-  },
-
-  stream: {
-    sampleInput: 'https://soundcloud.com/forss/flickermood',
-    run: async (input) => {
-      const { track, chosen, url } = await streamData(input);
-      return ok({
-        title: track.title,
-        artist: track.user ? track.user.username : '',
-        duration: Math.round((track.duration || 0) / 1000),
-        protocol: chosen.format.protocol,
-        preset: chosen.preset,
-        streamUrl: url,
-        url: track.permalink_url
+        downloadable: Boolean(track.downloadable),
+        comments,
+        related,
+        likers,
+        reposters,
+        station
       });
     }
   },
@@ -442,6 +304,7 @@ const actions = {
         duration: Math.round((track.duration || 0) / 1000),
         format: 'm3u8',
         preset: chosen.preset,
+        streamUrl: url,
         downloadUrl: url,
         note: 'URL HLS m3u8, unduh pakai ffmpeg atau yt-dlp',
         url: track.permalink_url
@@ -458,25 +321,10 @@ async function main() {
     console.log('Usage:');
     console.log(' node scrape.js home');
     console.log(' node scrape.js search avenged sevenfold');
-    console.log(' node scrape.js users avenged sevenfold');
-    console.log(' node scrape.js playlists avenged sevenfold');
-    console.log(' node scrape.js albums avenged sevenfold');
-    console.log(' node scrape.js user avengedsevenfold');
     console.log(' node scrape.js stalker avengedsevenfold');
-    console.log(' node scrape.js userplaylists avengedsevenfold');
-    console.log(' node scrape.js useralbums avengedsevenfold');
-    console.log(' node scrape.js likes forss');
-    console.log(' node scrape.js followers avengedsevenfold');
-    console.log(' node scrape.js following avengedsevenfold');
-    console.log(' node scrape.js usercomments forss');
     console.log(' node scrape.js playlist https://soundcloud.com/avengedsevenfold/sets/statica');
+    console.log(' node scrape.js album https://soundcloud.com/avengedsevenfold/sets/statica');
     console.log(' node scrape.js track https://soundcloud.com/avengedsevenfold/nightmare');
-    console.log(' node scrape.js comments https://soundcloud.com/avengedsevenfold/nightmare');
-    console.log(' node scrape.js related https://soundcloud.com/avengedsevenfold/nightmare');
-    console.log(' node scrape.js likers https://soundcloud.com/avengedsevenfold/nightmare');
-    console.log(' node scrape.js reposters https://soundcloud.com/avengedsevenfold/nightmare');
-    console.log(' node scrape.js station https://soundcloud.com/avengedsevenfold/nightmare');
-    console.log(' node scrape.js stream https://soundcloud.com/forss/flickermood');
     console.log(' node scrape.js download https://soundcloud.com/forss/flickermood');
     console.log(' node scrape.js test');
     return;
