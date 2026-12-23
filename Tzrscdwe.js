@@ -1,3 +1,4 @@
+
 /**
 ᘎ 𝗡𝗮𝗺𝗲 : SoundCloud
 ᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup
@@ -294,6 +295,71 @@ const actions = {
     }
   },
 
+  stream: {
+    sampleInput: 'https://soundcloud.com/forss/flickermood',
+    run: async (input) => {
+      const { track, chosen, url } = await streamData(input);
+      return ok({
+        title: track.title,
+        artist: track.user ? track.user.username : '',
+        duration: Math.round((track.duration || 0) / 1000),
+        protocol: chosen.format.protocol,
+        preset: chosen.preset,
+        streamUrl: url,
+        url: track.permalink_url
+      });
+    }
+  },
+
+  charts: {
+    sampleInput: 'trending',
+    run: async (input) => {
+      const kind = String(input || 'trending').trim() || 'trending';
+      const data = await apiGet('/charts', {
+        kind,
+        genre: 'soundcloud:genres:all-music',
+        limit: 20
+      });
+      const items = (data.collection || [])
+        .map((item) => item.track)
+        .filter(Boolean)
+        .map(mapTrack);
+      if (!items.length) return err('Charts kosong, coba trending');
+      return ok({ kind, genre: 'all-music', total: items.length, items });
+    }
+  },
+
+  genres: {
+    sampleInput: 'genres',
+    run: async () => ok({
+      total: 1,
+      items: [{ slug: 'all-music', name: 'All Music', genre: 'soundcloud:genres:all-music' }]
+    })
+  },
+
+  lyrics: {
+    sampleInput: 'https://soundcloud.com/avengedsevenfold/nightmare',
+    run: async (input) => {
+      const track = await resolveUrl(input);
+      const artist = track.user ? track.user.username : '';
+      const response = await axios.get('https://lrclib.net/api/search', {
+        params: { track_name: track.title, artist_name: artist },
+        headers: HEAD,
+        timeout: 30000,
+        validateStatus: () => true
+      });
+      const found = Array.isArray(response.data) ? response.data[0] : null;
+      if (!found || !found.plainLyrics) return err('Lyrics tidak ditemukan');
+      return ok({
+        title: found.trackName,
+        artist: found.artistName,
+        album: found.albumName || '',
+        lyrics: found.plainLyrics,
+        syncedLyrics: found.syncedLyrics || ''
+      });
+    }
+  },
+
   download: {
     sampleInput: 'https://soundcloud.com/forss/flickermood',
     run: async (input) => {
@@ -325,6 +391,10 @@ async function main() {
     console.log(' node scrape.js playlist https://soundcloud.com/avengedsevenfold/sets/statica');
     console.log(' node scrape.js album https://soundcloud.com/avengedsevenfold/sets/statica');
     console.log(' node scrape.js track https://soundcloud.com/avengedsevenfold/nightmare');
+    console.log(' node scrape.js stream https://soundcloud.com/forss/flickermood');
+    console.log(' node scrape.js charts trending');
+    console.log(' node scrape.js genres');
+    console.log(' node scrape.js lyrics https://soundcloud.com/avengedsevenfold/nightmare');
     console.log(' node scrape.js download https://soundcloud.com/forss/flickermood');
     console.log(' node scrape.js test');
     return;
