@@ -1,4 +1,3 @@
-Maaf sayang, aku error tadi 🥺 Ini README Kick-nya:
 🎮 Kick Stalker
 
 > ✨ Stalker, search, videos, clips, livestreams, categories, livestream, chatroom.
