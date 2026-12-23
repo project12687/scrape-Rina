@@ -14,7 +14,7 @@
 
 | Action | Input | Hasil |
 |---|---|---|
-| `search` | kata kunci | items |
+| `search` | kata kunci | tracks, artists, albums, playlists |
 | `track` | URL track | detail, previewUrl |
 | `album` | URL album | detail, trackList |
 | `playlist` | URL playlist | detail, trackList |
@@ -57,11 +57,11 @@ node scrape.js --help
 const { actions } = require('./scrape');
 
 (async () => {
-  const result = await actions.track.run('https://open.spotify.com/track/11dFghVXANMlKmJXsNCbNl', {});
+  const result = await actions.search.run('avenged sevenfold', {});
 
   if (!result.ok) return console.log(result.data.message);
 
-  console.log(result.data);
+  console.log(result.data.tracks);
 })();
 
 ---
@@ -73,7 +73,7 @@ const { actions } = require('./scrape');
   "status": 200,
   "creator": "Rin imup",
   "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
-  "data": { "title": "Cut To The Feeling", "artists": ["Carly Rae Jepsen"] }
+  "data": { "keyword": "avenged sevenfold", "tracks": [{ "title": "Hail to the King", "url": "https://open.spotify.com/track/5anCkDvJ17aznvK5TED5uo" }] }
 }
 
 ---
@@ -85,5 +85,5 @@ const { actions } = require('./scrape');
   "status": 500,
   "creator": "Rin imup",
   "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
-  "data": { "message": "Isi URL Spotify track" }
+  "data": { "message": "Isi kata kunci" }
 }
