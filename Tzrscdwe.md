@@ -1,6 +1,6 @@
 🎧 SoundCloud
 
-> ✨ Home, search, stalker, playlist, album, track, download.
+> ✨ Home, search, stalker, playlist, album, track, stream, charts, genres, lyrics, download.
 
 | Info | Detail |
 |---|---|
@@ -20,6 +20,10 @@
 | `playlist` | URL playlist | items |
 | `album` | URL album | items |
 | `track` | URL track | detail, comments, related, likers, reposters, station |
+| `stream` | URL track | streamUrl |
+| `charts` | trending | items |
+| `genres` | - | items |
+| `lyrics` | URL track | lyrics, syncedLyrics |
 | `download` | URL track | streamUrl, downloadUrl |
 
 ---
@@ -42,6 +46,10 @@ node scrape.js stalker avengedsevenfold
 node scrape.js playlist https://soundcloud.com/avengedsevenfold/sets/statica
 node scrape.js album https://soundcloud.com/avengedsevenfold/sets/statica
 node scrape.js track https://soundcloud.com/avengedsevenfold/nightmare
+node scrape.js stream https://soundcloud.com/forss/flickermood
+node scrape.js charts trending
+node scrape.js genres
+node scrape.js lyrics https://soundcloud.com/avengedsevenfold/nightmare
 node scrape.js download https://soundcloud.com/forss/flickermood
 node scrape.js test
 node scrape.js --help
@@ -53,8 +61,8 @@ node scrape.js --help
 const { actions } = require('./scrape');
 
 (async () => {
-  const result = await actions.album.run('https://soundcloud.com/avengedsevenfold/sets/statica', {});
-  console.log(result.data.items);
+  const result = await actions.lyrics.run('https://soundcloud.com/avengedsevenfold/nightmare', {});
+  console.log(result.data.lyrics);
 })();
 
 ---
@@ -66,7 +74,7 @@ const { actions } = require('./scrape');
   "status": 200,
   "creator": "Rin imup",
   "source": "https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H",
-  "data": { "title": "STATICA", "isAlbum": true, "totalTracks": 4 }
+  "data": { "kind": "trending", "total": 20 }
 }
 
 ❌ Contoh Output Gagal
@@ -76,5 +84,5 @@ const { actions } = require('./scrape');
   "status": 500,
   "creator": "Rin imup",
   "source": "https://whatsapp.com/channel/0029VbFJGhCF6sn1Y9DlT01H",
-  "data": { "message": "Stream polos tidak tersedia, track ini cuma encrypted HLS" }
+  "data": { "message": "Lyrics tidak ditemukan" }
 }
