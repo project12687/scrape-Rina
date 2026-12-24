@@ -302,12 +302,12 @@
       "category": "Search",
       "type": "javascript",
       "hasReadme": true,
-      "description": "",
+      "description": "Cari preset AM dari link TikTok atau YouTube.",
       "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : AM Preset Finder\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://amfinder(.)web(.)id",
       "size": 7320,
       "lines": 221,
       "createdAt": "2026-12-24T13:39:54.927Z",
-      "updatedAt": "2026-12-24T13:39:54.927Z"
+      "updatedAt": "2026-12-24T13:40:44.868Z"
     }
   ]
 }
