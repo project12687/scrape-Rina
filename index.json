@@ -308,6 +308,20 @@
       "lines": 221,
       "createdAt": "2026-12-24T13:39:54.927Z",
       "updatedAt": "2026-12-24T13:40:44.868Z"
+    },
+    {
+      "id": "Bunzaixg",
+      "name": "YouTube mp3",
+      "file": "Bunzaixg.js",
+      "category": "Download",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Ubah link YouTube jadi MP3 sampai 320 kbps.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : YouTube MP3\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://toolsforfree(.)app",
+      "size": 9682,
+      "lines": 396,
+      "createdAt": "2026-12-24T14:21:48.566Z",
+      "updatedAt": "2026-12-24T14:21:48.566Z"
     }
   ]
 }
