@@ -294,6 +294,20 @@
       "lines": 238,
       "createdAt": "2026-12-24T09:11:06.111Z",
       "updatedAt": "2026-12-24T09:11:22.382Z"
+    },
+    {
+      "id": "Yjwbekgz",
+      "name": "Am Finder",
+      "file": "Yjwbekgz.js",
+      "category": "Search",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : AM Preset Finder\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://amfinder(.)web(.)id",
+      "size": 7320,
+      "lines": 221,
+      "createdAt": "2026-12-24T13:39:54.927Z",
+      "updatedAt": "2026-12-24T13:39:54.927Z"
     }
   ]
 }
