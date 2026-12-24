@@ -266,6 +266,20 @@
       "lines": 308,
       "createdAt": "2026-12-24T04:18:22.521Z",
       "updatedAt": "2026-12-24T04:29:54.281Z"
+    },
+    {
+      "id": "Yrljupuc",
+      "name": "YouTube downloader",
+      "file": "Yrljupuc.js",
+      "category": "Download",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "untuk mendownload vidio dari link YouTube nanti berupa mp4 dan mp3",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : YouTubeUltra Downloader\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://youtubeultra(.)com/id/",
+      "size": 16131,
+      "lines": 480,
+      "createdAt": "2026-12-24T07:26:05.933Z",
+      "updatedAt": "2026-12-24T07:26:05.933Z"
     }
   ]
 }
