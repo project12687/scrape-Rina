@@ -238,6 +238,20 @@
       "lines": 483,
       "createdAt": "2026-12-24T01:29:58.474Z",
       "updatedAt": "2026-12-24T01:29:58.474Z"
+    },
+    {
+      "id": "Rnxujorb",
+      "name": "Samehadaku",
+      "file": "Rnxujorb.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": false,
+      "description": "searchAnime(query)\n getAnimeDetail(url)\n getEpisodeList(url)\n getEpisodeDetail(url)",
+      "preview": "/**\n * Scraper  : Samehadaku\n * Base URL : https://samehadaku.li\n * creator  : hilman ",
+      "size": 12384,
+      "lines": 355,
+      "createdAt": "2026-12-24T02:39:44.065Z",
+      "updatedAt": "2026-12-24T02:39:44.065Z"
     }
   ]
 }
