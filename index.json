@@ -288,12 +288,12 @@
       "category": "Tools",
       "type": "javascript",
       "hasReadme": true,
-      "description": "",
+      "description": "Tulis nama jadi gambar satelit Landsat NASA per huruf.",
       "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Your Name in Landsat\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://science(.)nasa(.)gov",
       "size": 7306,
       "lines": 238,
       "createdAt": "2026-12-24T09:11:06.111Z",
-      "updatedAt": "2026-12-24T09:11:06.111Z"
+      "updatedAt": "2026-12-24T09:11:22.382Z"
     }
   ]
 }
