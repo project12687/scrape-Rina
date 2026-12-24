@@ -260,12 +260,12 @@
       "category": "Tools",
       "type": "javascript",
       "hasReadme": false,
-      "description": "- getVideoInfo\n - getImages\n - getCommunityImages\n - getTags",
+      "description": "Tools YouTube \n- getVideoInfo\n - getImages\n - getCommunityImages\n - getTags",
       "preview": "/**\n * Scraper  : TubePilot\n * Base URL : https://tubepilot.ai\n * creator  : hilman",
       "size": 8932,
       "lines": 308,
       "createdAt": "2026-12-24T04:18:22.521Z",
-      "updatedAt": "2026-12-24T04:18:22.521Z"
+      "updatedAt": "2026-12-24T04:29:54.281Z"
     }
   ]
 }
