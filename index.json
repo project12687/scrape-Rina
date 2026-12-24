@@ -308,6 +308,20 @@
       "lines": 396,
       "createdAt": "2026-12-24T14:21:48.566Z",
       "updatedAt": "2026-12-24T14:21:48.566Z"
+    },
+    {
+      "id": "Fmjvggju",
+      "name": "YouTube Transcript",
+      "file": "Fmjvggju.js",
+      "category": "Tools",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Transkrip video YouTube lengkap dengan timestamp per baris.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : YouTube Transcript\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://youtube-transcript(.)ai",
+      "size": 11134,
+      "lines": 398,
+      "createdAt": "2026-12-24T15:46:24.915Z",
+      "updatedAt": "2026-12-24T15:46:24.915Z"
     }
   ]
 }
