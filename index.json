@@ -341,7 +341,7 @@
       "id": "Xoubmweq",
       "name": "Lichess",
       "file": "Xoubmweq.js",
-      "category": "Stalker",
+      "category": "Game",
       "type": "javascript",
       "hasReadme": true,
       "description": "Profil pemain, game, leaderboard, turnamen, team, puzzle, TV, dan opening explorer Lichess.",
@@ -349,7 +349,7 @@
       "size": 19792,
       "lines": 652,
       "createdAt": "2026-12-25T07:14:11.971Z",
-      "updatedAt": "2026-12-25T07:26:55.624Z"
+      "updatedAt": "2026-12-25T08:20:00.027Z"
     },
     {
       "id": "Yqoitslb",
