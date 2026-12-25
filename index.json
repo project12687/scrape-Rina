@@ -392,6 +392,20 @@
       "lines": 852,
       "createdAt": "2026-12-25T08:17:06.175Z",
       "updatedAt": "2026-12-25T08:17:06.175Z"
+    },
+    {
+      "id": "Mkzgsckk",
+      "name": "BanG Dream",
+      "file": "Mkzgsckk.js",
+      "category": "Game",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Database card, member, band, lagu, event, gacha, stamp, costume, comic, dan mission BanG Dream.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : BanG Dream\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://play(.)google(.)com/store/apps/details?id=com.bush…",
+      "size": 29118,
+      "lines": 824,
+      "createdAt": "2026-12-25T08:28:41.309Z",
+      "updatedAt": "2026-12-25T08:28:41.309Z"
     }
   ]
 }
