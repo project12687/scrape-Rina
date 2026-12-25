@@ -1,22 +1,28 @@
 📝 Lichess
 
 > ✨ Profil pemain, game, leaderboard, turnamen, team, puzzle, TV, dan opening explorer Lichess.
-Info	Detail
-👩‍💻 Creator	Rin imup
-🌐 Base	https://lichess.org
-📢 Sumber	https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m
+
+| Info | Detail |
+|---|---|
+| 👩‍💻 Creator | Rin imup |
+| 🌐 Base | https://lichess.org |
+| 📢 Sumber | https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m |
+
 ---
 
 💫 Daftar Action
-Action	Input	Hasil
-`stalker`	username	profil, online, rating
-`games`	username, `--max`	riwayat game, opening, moves
-`leaderboard`	mode / `all`	top pemain
-`tournaments`	`created` / id turnamen	daftar / detail turnamen
-`team`	nama / id team	detail / pencarian team
-`puzzle`	`daily` / id puzzle	puzzle, tema, solusi
-`tv`	channel / `all`	game live
-`opening`	`start` / FEN, `--db`	statistik opening, top games
+
+| Action | Input | Hasil |
+|---|---|---|
+| `stalker` | username | profil, online, rating |
+| `games` | username, `--max` | riwayat game, opening, moves |
+| `leaderboard` | mode / `all` | top pemain |
+| `tournaments` | `created` / id turnamen | daftar / detail turnamen |
+| `team` | nama / id team | detail / pencarian team |
+| `puzzle` | `daily` / id puzzle | puzzle, tema, solusi |
+| `tv` | channel / `all` | game live |
+| `opening` | `start` / FEN, `--db` | statistik opening, top games |
+
 ---
 
 💫 Install
