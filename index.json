@@ -420,6 +420,20 @@
       "lines": 644,
       "createdAt": "2026-12-25T08:36:00.970Z",
       "updatedAt": "2026-12-25T08:36:00.970Z"
+    },
+    {
+      "id": "Jjsjntcx",
+      "name": "IHSG & Saham IDX",
+      "file": "Jjsjntcx.js",
+      "category": "Tools",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Pantau IHSG, indeks IDX, top gainers/losers/volume, sektor, dan detail saham Indonesia.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : IHSG & Saham IDX\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://finance(.)yahoo(.)com/quote/^JKSE",
+      "size": 25382,
+      "lines": 881,
+      "createdAt": "2026-12-25T11:44:17.482Z",
+      "updatedAt": "2026-12-25T11:44:17.482Z"
     }
   ]
 }
