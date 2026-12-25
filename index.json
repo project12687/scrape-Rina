@@ -369,7 +369,7 @@
       "id": "Vbmitprv",
       "name": "Pokemon GO",
       "file": "Vbmitprv.js",
-      "category": "Search",
+      "category": "Game",
       "type": "javascript",
       "hasReadme": true,
       "description": "Database Pokemon, move, raid, egg, research, event, cuaca, counter, mega, dan costume Pokemon GO.",
@@ -377,7 +377,7 @@
       "size": 29789,
       "lines": 1013,
       "createdAt": "2026-12-25T08:04:13.562Z",
-      "updatedAt": "2026-12-25T08:04:13.562Z"
+      "updatedAt": "2026-12-25T08:19:21.473Z"
     },
     {
       "id": "Cpdpkkdh",
