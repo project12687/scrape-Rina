@@ -22,12 +22,15 @@ Action	Input	Hasil
 💫 Install
 
 Di Termux:
+
 pkg update && pkg install nodejs -y
 npm init -y
 npm i axios cheerio
+
 ---
 
 💫 Cara Pakai di Terminal
+
 node scrape.js stalker asdert9
 node scrape.js games asdert9
 node scrape.js leaderboard blitz
@@ -38,9 +41,11 @@ node scrape.js tv best
 node scrape.js opening start
 node scrape.js test
 node scrape.js --help
+
 ---
 
 💫 Cara Pakai di Kode
+
 const { actions } = require('./scrape');
 
 (async () => {
@@ -50,9 +55,11 @@ const { actions } = require('./scrape');
 
   console.log(result.data);
 })();
+
 ---
 
 ✅ Contoh Output Sukses
+
 {
   "ok": true,
   "status": 200,
@@ -68,9 +75,11 @@ const { actions } = require('./scrape');
     ]
   }
 }
+
 ---
 
 ❌ Contoh Output Gagal
+
 {
   "ok": false,
   "status": 500,
@@ -78,6 +87,7 @@ const { actions } = require('./scrape');
   "source": "https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m",
   "data": { "message": "isi username, contoh: node scrape.js stalker asdert9" }
 }
+
 ---
 
 💫 Catatan
