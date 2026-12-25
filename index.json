@@ -364,6 +364,20 @@
       "lines": 928,
       "createdAt": "2026-12-25T07:51:21.367Z",
       "updatedAt": "2026-12-25T07:51:21.367Z"
+    },
+    {
+      "id": "Vbmitprv",
+      "name": "Pokemon GO",
+      "file": "Vbmitprv.js",
+      "category": "Search",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Database Pokemon, move, raid, egg, research, event, cuaca, counter, mega, dan costume Pokemon GO.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Pokemon GO\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://pokemon-go-api(.)github(.)io",
+      "size": 29789,
+      "lines": 1013,
+      "createdAt": "2026-12-25T08:04:13.562Z",
+      "updatedAt": "2026-12-25T08:04:13.562Z"
     }
   ]
 }
