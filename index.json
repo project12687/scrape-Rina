@@ -327,7 +327,7 @@
       "id": "Mtqdrvcc",
       "name": "Albion online",
       "file": "Mtqdrvcc.js",
-      "category": "Stalker",
+      "category": "Game",
       "type": "javascript",
       "hasReadme": true,
       "description": "Profil player, guild, kill, battle, harga market, dan gold Albion Online server Asia.",
@@ -335,7 +335,7 @@
       "size": 20266,
       "lines": 590,
       "createdAt": "2026-12-25T06:46:49.434Z",
-      "updatedAt": "2026-12-25T06:46:49.434Z"
+      "updatedAt": "2026-12-25T08:20:11.070Z"
     },
     {
       "id": "Xoubmweq",
