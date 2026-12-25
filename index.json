@@ -406,6 +406,20 @@
       "lines": 824,
       "createdAt": "2026-12-25T08:28:41.309Z",
       "updatedAt": "2026-12-25T08:28:41.309Z"
+    },
+    {
+      "id": "Tcznsvim",
+      "name": "Magic arena",
+      "file": "Tcznsvim.js",
+      "category": "Game",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Database kartu, set, banlist, format, artist, keyword, simbol, harga, ruling, dan printing Magic Arena.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Magic Arena\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://play(.)google(.)com/store/apps/details?id=com.wiza…",
+      "size": 20879,
+      "lines": 644,
+      "createdAt": "2026-12-25T08:36:00.970Z",
+      "updatedAt": "2026-12-25T08:36:00.970Z"
     }
   ]
 }
