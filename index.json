@@ -355,7 +355,7 @@
       "id": "Yqoitslb",
       "name": "eFootball",
       "file": "Yqoitslb.js",
-      "category": "Search",
+      "category": "Game",
       "type": "javascript",
       "hasReadme": true,
       "description": "Database pemain, kartu, pack, manager, club, liga, skill, style, update, dan pemain authentic eFootball.",
@@ -363,7 +363,7 @@
       "size": 41143,
       "lines": 928,
       "createdAt": "2026-12-25T07:51:21.367Z",
-      "updatedAt": "2026-12-25T07:51:21.367Z"
+      "updatedAt": "2026-12-25T08:19:42.127Z"
     },
     {
       "id": "Vbmitprv",
