@@ -378,6 +378,20 @@
       "lines": 1013,
       "createdAt": "2026-12-25T08:04:13.562Z",
       "updatedAt": "2026-12-25T08:04:13.562Z"
+    },
+    {
+      "id": "Cpdpkkdh",
+      "name": "Blue Archive",
+      "file": "Cpdpkkdh.js",
+      "category": "Game",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Database student, skill, weapon, raid, event, stage, item, equipment, dan furniture Blue Archive.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Blue Archive\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://play(.)google(.)com/store/apps/details?id=com.nexo…",
+      "size": 26349,
+      "lines": 852,
+      "createdAt": "2026-12-25T08:17:06.175Z",
+      "updatedAt": "2026-12-25T08:17:06.175Z"
     }
   ]
 }
