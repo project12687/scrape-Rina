@@ -448,6 +448,20 @@
       "lines": 363,
       "createdAt": "2026-12-26T03:54:49.605Z",
       "updatedAt": "2026-12-26T03:54:49.605Z"
+    },
+    {
+      "id": "Esschkjb",
+      "name": "Pinterest",
+      "file": "Esschkjb.js",
+      "category": "Search",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Cari pin gambar dan video Pinterest, download media, board, dan user.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Pinterest Search & Download\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://www(.)pinterest(.)com",
+      "size": 16688,
+      "lines": 549,
+      "createdAt": "2026-12-26T03:58:50.401Z",
+      "updatedAt": "2026-12-26T03:58:50.401Z"
     }
   ]
 }
