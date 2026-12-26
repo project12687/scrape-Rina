@@ -471,13 +471,13 @@
       "type": "javascript",
       "hasReadme": true,
       "description": "Katalog komik Vyntex: populer, terbaru, search, detail, chapter, leaderboard, komunitas, dan profil.",
-      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Komik Vyntex\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://komik(.)vyntex(.)my(.)id",
-      "lockSalt": "",
-      "lockHash": "",
+      "preview": "",
+      "lockSalt": "945c982209adabbeeaaa1e212f71cf03",
+      "lockHash": "e5c5bc88689ec31dfe95ce55b2f7f02502c7ee9a313d1051c981ec6cb8180ff3",
       "size": 14870,
       "lines": 502,
       "createdAt": "2026-12-26T11:20:17.089Z",
-      "updatedAt": "2026-12-26T11:20:17.089Z"
+      "updatedAt": "2026-12-26T11:21:10.025Z"
     }
   ]
 }
