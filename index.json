@@ -494,6 +494,22 @@
       "lines": 773,
       "createdAt": "2026-12-26T14:10:34.373Z",
       "updatedAt": "2026-12-26T14:10:34.373Z"
+    },
+    {
+      "id": "Ymmaaiyx",
+      "name": "Fizzo novel",
+      "file": "Ymmaaiyx.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Katalog novel Fizzo: detail buku, sinopsis, kategori, dan daftar bab preview dari link share.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Fizzo Novel\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://www(.)fizzo(.)org",
+      "lockSalt": "",
+      "lockHash": "",
+      "size": 8254,
+      "lines": 310,
+      "createdAt": "2026-12-26T14:29:30.592Z",
+      "updatedAt": "2026-12-26T14:29:30.592Z"
     }
   ]
 }
