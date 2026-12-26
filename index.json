@@ -510,6 +510,22 @@
       "lines": 310,
       "createdAt": "2026-12-26T14:29:30.592Z",
       "updatedAt": "2026-12-26T14:29:30.592Z"
+    },
+    {
+      "id": "Kwkcrpyn",
+      "name": "Creen Ai",
+      "file": "Kwkcrpyn.js",
+      "category": "AI",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Katalog Creen AI plus generate gambar, video, dan audio pakai token akunmu sendiri.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Creen AI\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://www(.)creen(.)ai",
+      "lockSalt": "",
+      "lockHash": "",
+      "size": 31558,
+      "lines": 1001,
+      "createdAt": "2026-12-26T15:54:19.476Z",
+      "updatedAt": "2026-12-26T15:54:19.476Z"
     }
   ]
 }
