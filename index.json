@@ -462,6 +462,22 @@
       "lines": 549,
       "createdAt": "2026-12-26T03:58:50.401Z",
       "updatedAt": "2026-12-26T03:58:50.401Z"
+    },
+    {
+      "id": "Znuirgws",
+      "name": "Komik vyntek",
+      "file": "Znuirgws.js",
+      "category": "Anime",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Katalog komik Vyntex: populer, terbaru, search, detail, chapter, leaderboard, komunitas, dan profil.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Komik Vyntex\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://komik(.)vyntex(.)my(.)id",
+      "lockSalt": "",
+      "lockHash": "",
+      "size": 14870,
+      "lines": 502,
+      "createdAt": "2026-12-26T11:20:17.089Z",
+      "updatedAt": "2026-12-26T11:20:17.089Z"
     }
   ]
 }
