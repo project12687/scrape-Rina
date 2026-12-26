@@ -542,6 +542,22 @@
       "lines": 481,
       "createdAt": "2026-12-26T16:23:58.925Z",
       "updatedAt": "2026-12-26T16:24:10.160Z"
+    },
+    {
+      "id": "Exzqhkeo",
+      "name": "MCPEDL Minecraft",
+      "file": "Exzqhkeo.js",
+      "category": "Game",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Mod, map, texture pack, skin, dan script Minecraft PE dari MCPEDL lengkap dengan kategori dan link download.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : MCPEDL Minecraft\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://mcpedl(.)com",
+      "lockSalt": "",
+      "lockHash": "",
+      "size": 18919,
+      "lines": 651,
+      "createdAt": "2026-12-26T16:39:30.138Z",
+      "updatedAt": "2026-12-26T16:39:30.138Z"
     }
   ]
 }
