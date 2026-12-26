@@ -434,6 +434,20 @@
       "lines": 881,
       "createdAt": "2026-12-25T11:44:17.482Z",
       "updatedAt": "2026-12-25T11:44:17.482Z"
+    },
+    {
+      "id": "Hwsdggme",
+      "name": "Google Lens",
+      "file": "Hwsdggme.js",
+      "category": "Search",
+      "type": "javascript",
+      "hasReadme": true,
+      "description": "Cari gambar pakai Google Lens dari link atau upload file.",
+      "preview": "/**\nᘎ 𝗡𝗮𝗺𝗲 : Google Lens\nᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup\nᘎ 𝗕𝗮𝘀𝗲 : https://lens(.)google(.)com",
+      "size": 10196,
+      "lines": 363,
+      "createdAt": "2026-12-26T03:54:49.605Z",
+      "updatedAt": "2026-12-26T03:54:49.605Z"
     }
   ]
 }
